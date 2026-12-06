@@ -1,28 +1,3 @@
-# Sponsors
-
-We'd like to thank all of our generous sponsors that make [**Bhagavad Gita Api**](https://vedicscriptures.github.io/) possible throughout the years.
-
-A special thank you to the following sponsors for their considerable contributions:
-
-<table>
-  <tbody>
-    <tr>
-      <th align="center">
-        <a href="https://github.com/chaudharyachint08">
-        <sub><b>Achint Chaudhary</b></sub>
-        </a>
-      </th>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/chaudharyachint08">
-        <img src="https://avatars.githubusercontent.com/u/18164072?s=200&v=4" width="100px;" alt="Achint Chaudhary">
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 ## Looking to sponsor [Bhagavad Gita Api](https://vedicscriptures.github.io/)?
 
 Support this project by becoming a sponsor. Your logo will show up here with a link to your website.
