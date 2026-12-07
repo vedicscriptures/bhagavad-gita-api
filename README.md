@@ -37,144 +37,30 @@ The public GitHub Pages endpoints accept requests without an API key. This repos
 
 [![https://youtu.be/1OVXdkFoKIg](https://i.imgur.com/aAY2ZNO.png)](https://youtu.be/1OVXdkFoKIg)
 
-## 📚 Source Book
+## Books and commentary authors
 
-<table>
-<tbody><tr>
-    <td> 
-        <a href="https://www.amazon.in/Shrimad-Bhagavad-Gita-Audio-Discourses/dp/B07QB1YNWG/ref=as_li_ss_il?ie=UTF8&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=7a8fbbb4713a9cc1949e4ed30a2e1678">
-        <b>Swami Tejomayananda</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B07QB1YNWG&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td>
-        <a href="https://www.amazon.in/Bhagavad-Gita-Swami-Sivananda/dp/8170520002/ref=as_li_ss_il?crid=3FE20X9W8N3U0&amp;dchild=1&amp;keywords=swami+sivananda+books&amp;qid=1607076078&amp;sprefix=Swami+Sivananda+,popular,614&amp;sr=8-7&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=b2ff2a12ee00604c1b020453d18f5fd6">
-        <b>Swami Sivananda</b> 
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8170520002&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/Bhagavad-Gita-Philosophy-life/dp/B08CG7F9F8/ref=as_li_ss_il?dchild=1&amp;keywords=Shri+Purohit+Swami+book&amp;qid=1607076143&amp;sr=8-1&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=2bc6d056223d04817a074d6ccb444a53">
-        <b>Shri Purohit Swami</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B08CG7F9F8&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td>
-        <a href="https://www.amazon.in/shrimad-Bhagavad-Gita-Swami-Chinmayananda/dp/B07P9JQJ1Q/ref=as_li_ss_il?crid=YV9WCXZRPI38&amp;dchild=1&amp;keywords=swami+chinmayananda+bhagavad+gita&amp;qid=1607076179&amp;sprefix=Swami+Chinmayananda,aps,644&amp;sr=8-4&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=ef8d52f4c1fb01404f7532ffc7caf5b6">
-        <b>Swami Chinmayananda</b> 
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B07P9JQJ1Q&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/shri-Sankara-Dr-S-Sankaranarayanan/dp/8185141142/ref=as_li_ss_il?dchild=1&amp;qid=1607076492&amp;refinements=p_27:Dr.+S.Sankaranarayanan&amp;s=books&amp;sr=1-2&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=c4346687887547ee0f540fbdabe783f0">
-        <b>Dr.S.Sankaranarayan</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8185141142&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-</tr>
-<tr>
-    <td>  
-        <a href="https://www.amazon.in/shri-Ramanuja-Gita-Bhasya-English/dp/8178235188/ref=as_li_ss_il?dchild=1&amp;keywords=Swami+Adidevananda&amp;qid=1607076583&amp;s=books&amp;sr=1-4&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=25fbd382c61b77b39b947c30a75f3a76">
-        <b>Swami Adidevananda</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8178235188&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/Bhagavad-Gita-Shankaracharya-Gambhirananda-Swami-ebook/dp/B07QMVG2NR/ref=as_li_ss_il?dchild=1&amp;keywords=Swami+Gambirananda&amp;qid=1607076775&amp;s=digital-text&amp;sr=1-1-spell&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=fc8d7b3cdebb18073090685b0e19bddb">
-        <b>Swami Gambirananda</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B07QMVG2NR&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.com-Tatparya-Nirnaya-Anandatirtha-Volumes/dp/B00T9X23JA?">
-        <b>Shri Madhavacharya</b>
-        <br><img height="150vh" src="https://images-na.ssl-images-amazon.com/images/I/51shx3o7mUL._SX428_BO1,204,203,200_.jpg">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/shriMADBHAGAVADGITA-Translation-SANKARABHASYA-ANANDGIRI-VYAKHYA/dp/8170847133/ref=as_li_ss_il?dchild=1&amp;keywords=shri+Anandgiri&amp;qid=1607077935&amp;sr=8-2-fkmr0&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=45ad6e84fd919fe30da6ee46efe0916f">
-        <b>Shri Anandgiri</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8170847133&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.inpress-Shrimad-Bhagwatgeeta-Sanjivni-Translation/dp/B07SQQGV7M/ref=as_li_ss_il?crid=1NI6FMT26UILQ&amp;dchild=1&amp;keywords=swami+ramsukhdas+gita+hindi&amp;qid=1607077996&amp;sprefix=Swami+Ramsukhdas,aps,429&amp;sr=8-2&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=7208b48e307c51ed8f3501a7dfad3f46">
-        <b>Swami Ramsukhdas</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B07SQQGV7M&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-</tr>
-<tr>
-    <td> 
-        <a href="https://www.amazon.in/Bhagavad-Gita-Based-Ramanujas-Gitabhashyam/dp/1499696914/ref=as_li_ss_il?dchild=1&amp;keywords=shri+Ramanuja's+Gitabhashyam&amp;qid=1607078174&amp;sr=8-1&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=fe84187cb9ca2e15e226e9c533757ec4">
-        <b>Shri Ramanuja</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=1499696914&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/Abhinavaguptas-Commentary-Bhagavad-Gita-Gitartha-Samgraha/dp/8186569448/ref=as_li_ss_il?dchild=1&amp;keywords=shri+abhinavgupta+gita&amp;qid=1607078269&amp;sr=8-2&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=722405c6c94d6e2e00c09531d49ff627">
-        <b>Shri Abhinav Gupta</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8186569448&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/Bhagavad-Gita-Commentary-shri-Sankaracharya/dp/8185208085/ref=as_li_ss_il?ie=UTF8&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=67d6e12a556466297498fa4f344336aa">
-        <b>Shri Shankaracharya</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8185208085&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.com-Bhashyam-Commentary-Jayatirtha-Raghavendratirtha/dp/9381275408">
-        <b>Shri Jayatritha</b>
-        <br><img height="150vh" src="https://images-na.ssl-images-amazon.com/images/I/41qWJc3IxiL._SX368_BO1,204,203,200_.jpg">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/Subodhini-Commentry-Mahaprabhu-Vallabhacharya-Translation/dp/8170308607/ref=as_li_ss_il?ie=UTF8&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=be20615f65dca1914be6ed7f4424ef51">
-        <b>Shri Vallabhacharya</b><br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8170308607&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-</tr>
-<tr>
-    <td>
-        <a href="https://www.amazon.in/Bhagavad-Gita-Annotation-Gudhartha-Dipika/dp/8175051949/ref=as_li_ss_il?dchild=1&amp;qid=1607079583&amp;refinements=p_27:Madhusudana+Saraswati&amp;s=books&amp;sr=1-1&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=c72ec55fccfe3d5182a30a06b18b8de9">
-        <b>Shri M. Saraswati</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8175051949&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td>
-        <a href="https://www.amazon.in/shrimad-Bhagavad-Gita-shridhara-Swami/dp/8178234920/ref=as_li_ss_il?dchild=1&amp;keywords=shri+shridhara+Swami&amp;qid=1607079632&amp;s=books&amp;sr=1-1&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=025a7ddde09dfe6f0c2cc95d7b670aca">
-        <b>Shri shridhara Swami</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8178234920&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td>
-        <a href="https://www.amazon.in/shrimad-Bhagavad-Gita-Swarupananda-Swam…tag=vedicscriptur-21&amp;linkId=adf8f369848073dee2f2c305b3d2bfec">
-        <b>Shri Dhanpati</b> 
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B07QR2D2X4&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td>
-        <a href="https://www.amazon.in/Bhagavad-Gita-Viewed-Swami-Vivekananda/dp/8175053321/ref=as_li_ss_il?dchild=1&amp;keywords=Vedanta+gita&amp;qid=1607080279&amp;s=books&amp;sr=1-2&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=e9ff0620537ab376d45bb6440820592f">
-        <b>Vedantadeshika</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=8175053321&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-    <td> 
-        <a href="https://www.amazon.in/Hima-Communications-Purushothama-Yoga-Bhagavad/dp/B00FHU52LA/ref=as_li_ss_il?ie=UTF8&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=8ed142cc3911078375cbdd3fdc9a0611">
-        <b>Shri Purushottamji</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B00FHU52LA&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-        </a>
-    </td>
-</tr>
-<tr>
-    <td>
-        <a href="https://www.amazon.in/Shri-Krushnayan-Gopal-Neelkanth-Dandekar/dp/B07JD7Q9MB/ref=as_li_ss_il?dchild=1&amp;keywords=shri+neelkanth&amp;qid=1607083622&amp;s=books&amp;sr=1-4&amp;linkCode=li2&amp;tag=vedicscriptur-21&amp;linkId=6e0a0e1ae62aac762405a6dd2635813d">
-        <b>Shri Neelkanth</b>
-        <br><img height="150vh" src="https://ws-in.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B07JD7Q9MB&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=IN&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=vedicscriptur-21">
-    </a></td>
-</tr>
-</tbody></table>
+- Swami Tejomayananda
+- Swami Sivananda — *The Bhagavad Gita*
+- Shri Purohit Swami
+- Swami Chinmayananda
+- Dr. S. Sankaranarayan
+- Swami Adidevananda — *Śrī Rāmānuja Gītā Bhāṣya*, English translation of Rāmānuja’s commentary
+- Swami Gambirananda — *Bhagavad Gita with the Commentary of Sankaracarya*, English translation
+- Shri Madhavacharya — *Gītā Tātparya Nirṇaya*
+- Shri Anandgiri
+- Swami Ramsukhdas — *Śrīmad Bhagavadgītā — Sādhaka Sañjīvanī*
+- Shri Ramanuja — *Gītābhāṣya*
+- Shri Abhinav Gupta — *Gītārthasaṅgraha*
+- Shri Shankaracharya — *Bhagavadgītābhāṣya*
+- Shri Jayatritha
+- Shri Vallabhacharya
+- Shri M. Saraswati — *Gūḍhārthadīpikā*
+- Shri Shridhara Swami
+- Shri Dhanpati
+- Vedantadeshika
+- Shri Purushottamji
+- Shri Neelkanth
+- A.C. Bhaktivedanta Swami Prabhupada — *Bhagavad-gītā As It Is*
 
 ## 💻 Built with
 
