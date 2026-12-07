@@ -9,7 +9,7 @@
 	<a href="https://github.com/vedicscriptures/bhagavad-gita-api/graphs/traffic"><img alt="Total-Downlode" src="https://img.shields.io/github/downloads/vedicscriptures/bhagavad-gita-api/total.svg?style=flat-square"/></a>
 </p>
 <p align="center">
-	<a href="https://vedicscriptures.github.io">View Demo</a> · <a href="https://github.com/vedicscriptures/bhagavad-gita-api/issues/new/choose">Report Bug</a> · <a href="https://github.com/vedicscriptures/bhagavad-gita-api/issues/new/choose">Request Feature</a>
+<a href="https://vedicscriptures.github.io/?resource=bhagavad-gita/1/1#playground">Try the playground</a> · <a href="https://github.com/vedicscriptures/bhagavad-gita-api/issues/new/choose">Report Bug</a> · <a href="https://github.com/vedicscriptures/bhagavad-gita-api/issues/new/choose">Request Feature</a>
 </p>
 <p align="center">
 	<i>Loved the tool? Please consider <a href="https://paypal.me/ptprashanttripathi/100">donating</a> 💸 to help it improve!</i><br/><br/>
@@ -19,20 +19,21 @@
 	<a href="https://ptprashanttripathi.github.io/linkpe?pa=pt1998@ybl&pn=Pt.+Prashant+Tripathi" target="_blank"><img src="https://raw.githubusercontent.com/PtPrashantTripathi/linkpe/main/img/linkpebadge.svg" alt="Support Via UPI" height="23" style="border-radius:1px" /></a>
 </p>
 
-## About
+## Bhagavad Gita JSON API
 
-> Bhagavad-Gita-API is A lightweight Node.js based Bhagavad Gita API server
+Read all 18 chapters online or retrieve a single verse as JSON. Each verse includes Sanskrit, IAST and the available translations and commentaries credited to their authors. [Reader and API reference](https://vedicscriptures.github.io/docs/bhagavad-gita/) · [Dataset on GitHub](https://github.com/vedicscriptures/bhagavad-gita) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/bhagavad-gita-api-database)
 
-## :lock: API key
+| Public endpoint | Example |
+| --- | --- |
+| All chapters | [`/bhagavad-gita/`](https://vedicscriptures.github.io/bhagavad-gita/) |
+| One chapter | [`/bhagavad-gita/1/`](https://vedicscriptures.github.io/bhagavad-gita/1/) |
+| One verse | [`/bhagavad-gita/1/1/`](https://vedicscriptures.github.io/bhagavad-gita/1/1/) |
 
-> Its a public service Bhagavad Gita API, so free to use. No hidden costs, no hidden fees. Free for you to use on your non-monetized app
+```sh
+curl -fsSL https://vedicscriptures.github.io/bhagavad-gita/1/1/
+```
 
-## 🚀 Api Reference
-
-1. GET [/slok/:ch/:sl](https://vedicscriptures.github.io/#get-slokchsl)
-2. GET [/chapters](https://vedicscriptures.github.io/#get-chapters)
-3. GET [/chapter/:ch](https://vedicscriptures.github.io/#get-chapterch)
-
+The public GitHub Pages endpoints accept requests without an API key. This repository also contains the self-hosted Node.js and MongoDB server. Its [route definitions](src/routes/index.js) include `/chapters`, `/chapter/:ch` and `/slok/:ch/:sl`.
 
 [![https://youtu.be/1OVXdkFoKIg](https://i.imgur.com/aAY2ZNO.png)](https://youtu.be/1OVXdkFoKIg)
 
