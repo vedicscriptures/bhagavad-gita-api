@@ -103,3 +103,7 @@ The public GitHub Pages endpoints accept requests without an API key. This repos
 
 <hr>
 <p align="center">Developed with ❤️ in India 🇮🇳</p>
+
+## License
+
+[GPL-3.0](LICENSE)
