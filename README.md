@@ -2,7 +2,7 @@
 <p align="center"><img alt="Bhagavad Gita API" src="https://repository-images.githubusercontent.com/314205765/0bb18d80-2b22-11eb-8f6f-ccf20c0c2679" width="400vw"/></p>
 <p align="center">
 	<a href="https://github.com/PtPrashantTripathi"><img alt="Devloper" src="https://img.shields.io/badge/Devloper-Pt.%20Prashant%20Tripathi-Success.svg?style=flat-square"/></a>
-	<a href="https://github.com/vedicscriptures/bhagavad-gita-api/LICENSE"><img alt="License" src="https://img.shields.io/github/license/vedicscriptures/bhagavad-gita-api.svg?style=flat-square"/></a>
+  <a href="https://github.com/vedicscriptures/bhagavad-gita-api/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/vedicscriptures/bhagavad-gita-api.svg?style=flat-square"/></a>
 	<a href="https://vedicscriptures.github.io"><img alt="Website Status" src="https://img.shields.io/website/http/ptprashanttripathi.github.io.svg?down_message=Down&up_message=Online&style=flat-square"/></a>
 	<a href="https://github.com/vedicscriptures/bhagavad-gita-api/stargazers"><img alt="stars-shield" src="https://img.shields.io/github/stars/vedicscriptures/bhagavad-gita-api.svg?style=flat-square"/></a>
 	<a href="https://github.com/vedicscriptures/bhagavad-gita-api/network/members"><img alt="forks-shield" src="https://img.shields.io/github/forks/vedicscriptures/bhagavad-gita-api.svg?style=flat-square"/></a>
@@ -34,6 +34,8 @@ curl -fsSL https://vedicscriptures.github.io/bhagavad-gita/1/1/
 ```
 
 The public GitHub Pages endpoints accept requests without an API key. This repository also contains the self-hosted Node.js and MongoDB server. Its [route definitions](src/routes/index.js) include `/chapters`, `/chapter/:ch` and `/slok/:ch/:sl`.
+
+For self-hosting, use Node.js 26 LTS and npm 11. Set `MONGODBURI` to a MongoDB database containing the Gita and API key collections, then run `npm install` and `npm start`.
 
 [![https://youtu.be/1OVXdkFoKIg](https://i.imgur.com/aAY2ZNO.png)](https://youtu.be/1OVXdkFoKIg)
 

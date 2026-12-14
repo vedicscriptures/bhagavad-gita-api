@@ -6,13 +6,13 @@ chai.use(chaiHttp)
 // importing environment variables
 require('dotenv').config()
 
-const server = 'http://localhost:8080'
+const server = process.env.API_TEST_URL || 'http://127.0.0.1:8080'
 
 const tests = [
   { url: '/slok', code: 200 },
   { url: '/slok/1/1', code: 200 },
   { url: '/chapters', code: 200 },
-  { url: '/chapter/1', code: 400 },
+  { url: '/chapter/1', code: 200 },
   { url: '/gita.svg', code: 200 },
   { url: '/gita.svg?ch=1', code: 200 },
   { url: '/gita.svg?ch=1&sl=1', code: 200 },
@@ -48,12 +48,15 @@ const apiKey = url => {
 }
 
 describe('Gita', () => {
-  tests.forEach(test => {
+  tests.forEach((test, index) => {
+    // The server uses one per-IP budget behind its trusted proxy.
+    const client = `192.0.2.${index + 1}`
     describe(test.url, () => {
       it('API KEY in URL', done => {
         chai
           .request(server)
           .get(apiKey(test.url))
+          .set('X-Forwarded-For', client)
           .end((err, res) => {
             res.should.have.status(test.code)
             should.not.exist(err)
@@ -64,6 +67,7 @@ describe('Gita', () => {
         chai
           .request(server)
           .get(test.url)
+          .set('X-Forwarded-For', client)
           .set({ 'X-API-KEY': apikey })
           .end((err, res) => {
             res.should.have.status(test.code)

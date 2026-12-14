@@ -41,7 +41,8 @@
         "express": "4.21.2",
         "mongoose": "8.22.1",
         "rate-limiter-flexible": "2.3.6",
-        "redis": "4.0.3" ,"express-rate-limit": "7.4.0"
+        "redis": "4.0.3",
+        "express-rate-limit": "7.4.0"
     },
     "devDependencies": {
         "chai": "^4.3.6",
@@ -56,7 +57,7 @@
         "prettier": "2.6.1"
     },
     "engines": {
-        "node": "12.x",
-        "npm": "7.x"
+        "node": "26.x",
+        "npm": "11.x"
     }
 }
