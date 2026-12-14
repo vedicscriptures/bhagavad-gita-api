@@ -1,0 +1,19 @@
+# Run `pre-commit install` once per checkout. If a hook formats a file,
+# review and stage the formatted changes before retrying the commit.
+exclude: '(^|/)(?:node_modules|vendor|dist(?:-gita)?|build|coverage|\.next|\.venv)/|(^|/)(?:package-lock\.json|npm-shrinkwrap\.json)$|\.min\.(?:js|css)$'
+repos:
+  - repo: local
+    hooks:
+      - id: prettier-format
+        name: Prettier (JSON, YAML, Markdown, HTML, JavaScript, CSS)
+        entry: prettier --write --ignore-unknown
+        language: node
+        additional_dependencies: [prettier@3.10.3]
+        types: [text]
+        files: '(?i)\.(?:json|ya?ml|md|markdown|html?|[cm]?js|jsx|css)$'
+      - id: ruff-format
+        name: Ruff (Python)
+        entry: ruff format --force-exclude
+        language: python
+        additional_dependencies: [ruff==0.17.7]
+        types_or: [python, pyi]
